@@ -20,6 +20,8 @@ export const Route = createFileRoute("/_authenticated/career-assistant")({
       },
       { property: "og:title", content: "AI Career Assistant — InterviewPrep AI" },
       { property: "og:description", content: "Career guidance grounded in your own performance data." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: CareerAssistantPage,

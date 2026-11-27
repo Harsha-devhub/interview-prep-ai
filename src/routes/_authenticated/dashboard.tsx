@@ -26,6 +26,8 @@ export const Route = createFileRoute("/_authenticated/dashboard")({
       { name: "description", content: "Track your preparation score, daily goals, streak and weak areas at a glance." },
       { property: "og:title", content: "Dashboard — InterviewPrep AI" },
       { property: "og:description", content: "Preparation score, daily goals, streak and weak areas." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: DashboardPage,

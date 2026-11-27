@@ -22,6 +22,8 @@ export const Route = createFileRoute("/_authenticated/practice")({
       { name: "description", content: "Practice MCQ, conceptual, coding and interview questions by topic and difficulty with instant AI grading." },
       { property: "og:title", content: "Practice — InterviewPrep AI" },
       { property: "og:description", content: "Practice by topic, difficulty and question type with instant AI grading." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: PracticePage,

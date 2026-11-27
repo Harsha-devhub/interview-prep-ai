@@ -27,6 +27,8 @@ export const Route = createFileRoute("/_authenticated/question-bank")({
       },
       { property: "og:title", content: "Question Bank — InterviewPrep AI" },
       { property: "og:description", content: "Curated interview questions with model answers, bookmarks and progress." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: QuestionBankPage,

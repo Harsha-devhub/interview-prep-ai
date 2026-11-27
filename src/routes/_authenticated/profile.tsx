@@ -19,6 +19,8 @@ export const Route = createFileRoute("/_authenticated/profile")({
       { name: "description", content: "Set your target role, experience level and technical skills." },
       { property: "og:title", content: "Profile — InterviewPrep AI" },
       { property: "og:description", content: "Set your target role, experience level and skills." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: ProfilePage,

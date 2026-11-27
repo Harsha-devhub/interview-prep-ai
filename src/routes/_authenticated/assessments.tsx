@@ -18,6 +18,8 @@ export const Route = createFileRoute("/_authenticated/assessments")({
       { name: "description", content: "Timed MCQ assessments by topic with instant scoring and review." },
       { property: "og:title", content: "Assessments — InterviewPrep AI" },
       { property: "og:description", content: "Timed MCQ assessments with instant scoring and review." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: AssessmentsPage,

@@ -18,6 +18,8 @@ export const Route = createFileRoute("/_authenticated/roadmap")({
       { name: "description", content: "Get a personalised 4-week interview preparation roadmap built around your weak topics." },
       { property: "og:title", content: "Roadmap — InterviewPrep AI" },
       { property: "og:description", content: "A personalised 4-week interview preparation plan." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: RoadmapPage,

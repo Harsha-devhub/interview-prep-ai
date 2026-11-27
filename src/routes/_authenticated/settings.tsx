@@ -17,6 +17,8 @@ export const Route = createFileRoute("/_authenticated/settings")({
       { name: "description", content: "Manage your account, notification preferences and appearance." },
       { property: "og:title", content: "Settings — InterviewPrep AI" },
       { property: "og:description", content: "Manage your account and preferences." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: SettingsPage,

@@ -25,6 +25,8 @@ export const Route = createFileRoute("/_authenticated/hr-practice")({
       },
       { property: "og:title", content: "HR Interview Practice — InterviewPrep AI" },
       { property: "og:description", content: "AI-scored practice for the HR round." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: HrPracticePage,

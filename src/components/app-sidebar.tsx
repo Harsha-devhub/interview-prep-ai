@@ -10,6 +10,8 @@ import {
   User,
   Settings,
   Sparkles,
+  MessagesSquare,
+  Bot,
 } from "lucide-react";
 import {
   Sidebar,

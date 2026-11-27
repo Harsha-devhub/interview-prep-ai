@@ -24,6 +24,8 @@ export const Route = createFileRoute("/_authenticated/progress")({
       { name: "description", content: "See how your interview scores trend and which topics still need work." },
       { property: "og:title", content: "Progress — InterviewPrep AI" },
       { property: "og:description", content: "See how your interview scores trend over time." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: ProgressPage,

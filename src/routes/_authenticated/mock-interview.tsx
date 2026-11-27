@@ -29,6 +29,8 @@ export const Route = createFileRoute("/_authenticated/mock-interview")({
       },
       { property: "og:title", content: "AI Mock Interview — InterviewPrep AI" },
       { property: "og:description", content: "Adaptive AI mock interviews with a scored panel report." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: MockInterviewPage,
